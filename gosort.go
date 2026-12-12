@@ -1,5 +1,5 @@
 // Janis Vucens 251RDC065
-// Resources used: https://go.dev/tour/, chatgpt: https://chatgpt.com/uc/6b1d2603-88a0-83ea-8175-2e6ecf73fd9a
+// Resources used: https://go.dev/tour/ chatgpt: https://chatgpt.com/uc/6b1d2603-88a0-83ea-8175-2e6ecf73fd9a
 
 package main
 
